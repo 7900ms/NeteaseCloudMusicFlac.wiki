@@ -1,5 +1,6 @@
 Welcome to the NeteaseCloudMusicFlac wiki!
 
+海外地区版权问题 [[issue](https://github.com/YongHaoWu/NeteaseCloudMusicFlac/issues/1)]
 海外由于版权问题无法下载歌曲, 所以会导致此issue, 无法正常使用, 需要修改DNS配置, 里面有解决方法
 
 you can change your host and it may solve this problem......
