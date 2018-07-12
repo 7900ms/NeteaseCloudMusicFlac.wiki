@@ -54,7 +54,7 @@ if __name__ == "__main__":
 ```
 
 ```
-# netease_cdn.py // modified for py3
+# netease_cdn.py // modified for py3, may need to use python shell "> import dns"
 # https://gist.github.com/NKUCodingCat/9021caca8e4e9c76dadcf597f839bc89
 # https://github.com/YongHaoWu/NeteaseCloudMusicFlac/issues/1
 # This script may use ~8 MiB Memory, it is fast and safe
