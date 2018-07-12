@@ -21,7 +21,7 @@ you can change your host and it may solve this problem......
 Btw, I am writting a script to find netease music CDN..... right there : https://gist.github.com/NKUCodingCat/9021caca8e4e9c76dadcf597f839bc89 which will find the IP of m*.music.126.net
 
 ```
-# netease_cdn.py
+# netease_cdn.py // modified for py3
 # This script may use ~8 MiB Memory, it is fast and safe
 
 def find_IP(dns_ser, domain, timeout = 2):
@@ -44,9 +44,14 @@ if __name__ == "__main__":
 
     from multiprocessing.dummy import Pool
     import operator
+    from functools import reduce
     
     p = Pool(20)
     J = set(reduce(operator.add, p.map(_, Ser)))
     for j in J:
-        print j
+        print (j)
 ```
+
+[python online](https://repl.it/languages/python3) that supports 'import dns', supports py3
+
+-
